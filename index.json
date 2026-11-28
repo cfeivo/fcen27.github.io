@@ -48,9 +48,9 @@
       },
       "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAC1UlEQVR42u3dwW0jMQxAUfeSPrerdJMa9r6nLHIwEAQbbGxRHIp8BNyA/nPGHk3k280YY4wxZuC8/Hp9twpNw0a/rOqg2FCIDoPoMAgPgugwCA+C+BAID4LwIIgPgfAgiA+B+BCID4H4EIgPgfgQiA+B+MMRiDMYgSiDEYgxGIEIwxEIMBiAxR+MwKLveX3M2+8/9RGIFR/+Hv9jSgMQLDb6Pfw9/rMA0hCIFxc+Mn4KAAHjwn+OHwVgKwIRY6J/Df85fgSAbQgEXQ//v/hlAYi6Fj0z/hYEAseG/1d8ABqG/y7+UQDEfjz6M/GjAYQhED4ufGb8EADCv6fE3wVgGYHoOfEBaBz+WACinx9/CYHwOfEBaBr+p/FLAhA9L34GgIcRCL8Wv9K7fxyAq8NXfPe3B7BzdsYHoHD4jPglAUyP/kz46vEfQjA5/LPxAWgQPjs+AEWir4RfiQ9AgfCT4pcGcNWsxAfg0OgR4VfjjwZw9VSIPw5AlZkcv+xngFPCR8UvDWDqEztTAByJIPo/cq6O7xKQ8IoM3yX+KAAVr/sAXHTmTqX4AFx4/g4AQwBcub9fOf5oALse6ASgIYCdA0Cx83ky4wNwwM2hzvFbPRi649gW7/5BAL4iyBgAih7lkjUANH/QpM31fwqATDhH/qhEZwDZfz2O/EWRjgCuuoQAUDz+TgRH/6ZQFwBXfpg8Nn4HABW+TQBwEYAqXymPBnDqeQFV7iscH/80ANVuLrUAUB3B7sVu/fhXFwBVbzMDMPiwyTZ//iFY22toER+A9f2G4wFA8BiCdvEh2HPr+aj4APwMQWsAENQEcMscAOI3oY4CAMH3CEbEhyBvP6JsfABy9yRKAoAgf1+iVHwIXvt/5YNAfAjEh0B8CMSHQHwIxIdAfAjEh0B8CMQHQXgIxAdBeBCEh0B8EISHQfTxENQaiEGVgRis/iAUVrUpFKtgjDFm4PwFI1lfeG+a+hwAAAAASUVORK5CYII=",
       "author": "cfeivo",
-      "homepage": "https://github.com/fcen27/dsh-tg-mirror#readme",
+      "homepage": "https://github.com/cfeivo/dsh-tg-mirror#readme",
       "repository": {
-        "url": "https://github.com/fcen27/dsh-tg-mirror"
+        "url": "https://github.com/cfeivo/dsh-tg-mirror"
       },
       "metadata": {
         "category": "channels",
@@ -65,7 +65,7 @@
           "publishTimestamp": 1795845192,
           "source": {
             "type": "git",
-            "url": "https://github.com/fcen27/dsh-tg-mirror",
+            "url": "https://github.com/cfeivo/dsh-tg-mirror",
             "commit": "c2141a1361f89a6aa0bf416d31115d6d631fd333"
           },
           "engines": {
@@ -77,7 +77,7 @@
           "publishTimestamp": 1795876219,
           "source": {
             "type": "git",
-            "url": "https://github.com/fcen27/dsh-tg-mirror",
+            "url": "https://github.com/cfeivo/dsh-tg-mirror",
             "commit": "bfab3e52b60e50d2f31b711d5b350f44ac698933"
           },
           "engines": {
@@ -98,9 +98,9 @@
       },
       "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAChElEQVR42u3dPW7CQBSFUbaRvXmBWV2KlGmI6NJEQjAz783c8yRKDPJ3bP6MfbsZY4wxxgTOx+d1txYODTv6Zq0GxYZCdBhEh0F4EESHQXgQxIdAeBCEB0F8CIQHQXwIxIdAfAjEh0B8CMSHQHwIxA9HIE4wAlGCEYgRjECEcATdVsZjADg4/oiBYKP4KwaChgAqBoAG8TsMBAUAOg4AC+LvMBAEx4dgEoAdJxpAevx4BOLvh6AdgJMmCoD44QjE3xeBrd9e4G7rtxcAAAC7fy8DO2/9OywPgEVH73Ra3rEAOh++BcACBB0AjF521XMFwB4gD8DMN1cdARz3PqDbR0CfAhYC8NNv+E/EAAAAwJPz9fMNwMkAHoHfvcUC2BXBiOhdMQBQFL4LBACKw1dD8AeQJuGrIADQMP5KBP782TT+KgTxf/3uHB8C8acjiD37x07xZyJoc/4f8WsQxJ0ACoDGAFYg2Dn+DARxLwEABAM4If5oBAC8sOIr738kgF12/3+fc8X94wG8i2f0Cl95/1IAHb4NHHG2cHuA4sPCX4k/6nFGvvnq8B5gBILWAGY8lk8BmwCY9VgANAOw+lh6ABr8Rfw/ACu+awCg+AQR1dfzAaAZgIqb+A1OFAXAhlu/vYCtHwAAIIiPf9LlYf3+D4H4LhJ9OfzLVcIvACC47P7TAXSFEHXxSBCaffOXjmA2hGcfI+7i0SdjeGX50ZeQ3w3ILGRt4wOwZm/TGgAEayC0jQ9Bn5eXW+UIdeCl4iEQHwLxIRAfAvEhEB8C8SEQHwLxIRAfAvEhEB8C8UEQHgLxQRAeBOEhEB8E4WEQHQThkzGoEojB2g9CYa0eCsVaMMYYEzi/9usiCYF00bUAAAAASUVORK5CYII=",
       "author": "cfeivo",
-      "homepage": "https://github.com/fcen27/dsh-wx-mirror#readme",
+      "homepage": "https://github.com/cfeivo/dsh-wx-mirror#readme",
       "repository": {
-        "url": "https://github.com/fcen27/dsh-wx-mirror"
+        "url": "https://github.com/cfeivo/dsh-wx-mirror"
       },
       "metadata": {
         "category": "channels",
@@ -115,7 +115,7 @@
           "publishTimestamp": 1795848451,
           "source": {
             "type": "git",
-            "url": "https://github.com/fcen27/dsh-wx-mirror",
+            "url": "https://github.com/cfeivo/dsh-wx-mirror",
             "commit": "0afaf92e22ecae7ee89f45b9a390a81951b1d150"
           },
           "engines": {
