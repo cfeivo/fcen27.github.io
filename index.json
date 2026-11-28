@@ -71,6 +71,18 @@
           "engines": {
             "dsh": ">=0.2.2-rc.5"
           }
+        },
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1795876219,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/fcen27/dsh-tg-mirror",
+            "commit": "bfab3e52b60e50d2f31b711d5b350f44ac698933"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
         }
       ]
     },
